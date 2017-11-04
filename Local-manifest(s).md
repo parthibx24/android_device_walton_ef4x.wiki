@@ -1,0 +1,9 @@
+Local Manifest of Lineage 13.0
+   ```
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+	<project path="external/stlport" name="LineageOS/android_external_stlport" remote="github" revision="cm-13.0"/>
+	<project path="device/walton/ef4x" name="Parthib24/android_device_walton_ef4x" remote="github" revision="cm-13.0"/>
+	<project path="vendor/sprd" name="Parthib24/android_vendor_sprd" remote="github" revision="cm-13.0"/>
+</manifest>
+   ```
