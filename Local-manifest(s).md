@@ -1,4 +1,4 @@
-> local manifest be saved on `.repo/local_manifests` and named as `ef4x.xml`
+> local manifest should be saved on `.repo/local_manifests` and named as `ef4x.xml`
 
 Local Manifest of Lineage 13.0
    ```
