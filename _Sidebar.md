@@ -1,1 +1,0 @@
-https://github.com/Parthib24/android_device_walton_ef4x/wiki/_new?wiki%5Bname%5D=_Sidebar#
